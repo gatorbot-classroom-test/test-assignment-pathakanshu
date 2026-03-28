@@ -2,7 +2,7 @@
 Tutorial 1: Weather Data Cleaning and Visualization
 ====================================================
 
-Name: Anshu Pathak
+Name: Anshu Pathai k
 
 
 This program demonstrates data cleaning using sets, lists, and dictionaries,
