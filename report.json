@@ -1,0 +1,106 @@
+{
+    "amount_correct": 10,
+    "percentage_score": 91,
+    "report_time": "2026-03-27 20:51:17",
+    "checks": [
+        {
+            "description": "Ensure that the weather_plotter.py file exists in tutorial_01",
+            "check": "ConfirmFileExists",
+            "status": true,
+            "path": "tutorials/tutorial_01_weather_analysis/weather_plotter.py"
+        },
+        {
+            "description": "Complete all TODOs, remove the TODO markers in weather_plotter.py",
+            "check": "MatchFileFragment",
+            "options": {
+                "fragment": "TODO",
+                "count": 0,
+                "exact": true
+            },
+            "status": true,
+            "path": "tutorials/tutorial_01_weather_analysis/weather_plotter.py"
+        },
+        {
+            "description": "Write your name and then remove the the 'Add Your Name Here' prompt in the weather_plotter.py file",
+            "check": "MatchFileFragment",
+            "options": {
+                "fragment": "Add Your Name Here",
+                "count": 0,
+                "exact": true
+            },
+            "status": true,
+            "path": "tutorials/tutorial_01_weather_analysis/weather_plotter.py"
+        },
+        {
+            "description": "Ensure that the weather_data.csv file exists in tutorial_01",
+            "check": "ConfirmFileExists",
+            "status": true,
+            "path": "tutorials/tutorial_01_weather_analysis/weather_data.csv"
+        },
+        {
+            "description": "Ensure that the equation_plotter.py file exists in tutorial_02",
+            "check": "ConfirmFileExists",
+            "status": true,
+            "path": "tutorials/tutorial_02_equation_plotter/equation_plotter.py"
+        },
+        {
+            "description": "Complete all TODOs, remove the TODO markers in equation_plotter.py",
+            "check": "MatchFileFragment",
+            "options": {
+                "fragment": "TODO",
+                "count": 0,
+                "exact": true
+            },
+            "status": true,
+            "path": "tutorials/tutorial_02_equation_plotter/equation_plotter.py"
+        },
+        {
+            "description": "Write your name and then remove the the 'Add Your Name Here' prompt in the equation_plotter.py file",
+            "check": "MatchFileFragment",
+            "options": {
+                "fragment": "Add Your Name Here",
+                "count": 0,
+                "exact": true
+            },
+            "status": true,
+            "path": "tutorials/tutorial_02_equation_plotter/equation_plotter.py"
+        },
+        {
+            "description": "Ensure that reflection.md file exists in the writing/ directory",
+            "check": "ConfirmFileExists",
+            "status": true,
+            "path": "writing/reflection.md"
+        },
+        {
+            "description": "Complete all TODOs, remove the TODO markers in the reflection.md",
+            "check": "MatchFileFragment",
+            "options": {
+                "fragment": "TODO",
+                "count": 0,
+                "exact": true
+            },
+            "status": true,
+            "path": "writing/reflection.md"
+        },
+        {
+            "description": "Write your name and then remove the the 'Add Your Name Here' prompt in the reflection file",
+            "check": "MatchFileFragment",
+            "options": {
+                "fragment": "Add Your Name Here",
+                "count": 0,
+                "exact": true
+            },
+            "status": true,
+            "path": "writing/reflection.md"
+        },
+        {
+            "description": "Have at least a specific minimum number of commits (5) in repository",
+            "check": "CountCommits",
+            "options": {
+                "count": 5
+            },
+            "status": false,
+            "diagnostic": "Found 1 commit(s) in the Git repository"
+        }
+    ]
+}

@@ -1,0 +1,82 @@
+# --> check the Python programs in tutorials
+- tutorials/tutorial_01_weather_analysis/weather_plotter.py:
+  - description: Ensure that the weather_plotter.py file exists in tutorial_01
+    check: ConfirmFileExists
+  - description: Complete all TODOs, remove the TODO markers in weather_plotter.py
+    check: MatchFileFragment
+    options:
+      fragment: TODO
+      count: 0
+      exact: true
+  - description: Write your name and then remove the the 'Add Your Name Here' prompt in the weather_plotter.py file
+    check: MatchFileFragment
+    options:
+      fragment: "Add Your Name Here"
+      count: 0
+      exact: true
+
+- tutorials/tutorial_01_weather_analysis/weather_data.csv:
+  - description: Ensure that the weather_data.csv file exists in tutorial_01
+    check: ConfirmFileExists
+
+- tutorials/tutorial_02_equation_plotter/equation_plotter.py:
+  - description: Ensure that the equation_plotter.py file exists in tutorial_02
+    check: ConfirmFileExists
+  - description: Complete all TODOs, remove the TODO markers in equation_plotter.py
+    check: MatchFileFragment
+    options:
+      fragment: TODO
+      count: 0
+      exact: true
+  - description: Write your name and then remove the the 'Add Your Name Here' prompt in the equation_plotter.py file
+    check: MatchFileFragment
+    options:
+      fragment: "Add Your Name Here"
+      count: 0
+      exact: true
+
+- writing/reflection.md:
+  - description: Ensure that reflection.md file exists in the writing/ directory
+    check: ConfirmFileExists
+  - description: Complete all TODOs, remove the TODO markers in the reflection.md
+    check: MatchFileFragment
+    options:
+      fragment: TODO
+      count: 0
+      exact: true
+  - description: Write your name and then remove the the 'Add Your Name Here' prompt in the reflection file
+    check: MatchFileFragment
+    options:
+      fragment: "Add Your Name Here"
+      count: 0
+      exact: true
+  # - description: Write at least 100 words in answering Q1 about sets vs lists
+  #   check: CountFileWords
+  #   options:
+  #     count: 100
+  #     exact: false
+  # - description: Write at least 100 words in answering Q2 about dictionary comprehensions
+  #   check: CountFileWords
+  #   options:
+  #     count: 100
+  #     exact: false
+  # - description: Write at least 100 words in answering Q3 about list comprehensions
+  #   check: CountFileWords
+  #   options:
+  #     count: 100
+  #     exact: false
+
+# --> check README files exist
+# - tutorials/tutorial_01_weather_analysis/README.md:
+#   - description: Ensure that README.md exists in tutorial_01
+#     check: ConfirmFileExists
+
+# - tutorials/tutorial_02_equation_plotter/README.md:
+#   - description: Ensure that README.md exists in tutorial_02
+#     check: ConfirmFileExists
+
+# count number of commits in the GitHub repository
+- description: Have at least a specific minimum number of commits (5) in repository
+  check: CountCommits
+  options:
+    count: 5

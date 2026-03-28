@@ -1,0 +1,57 @@
+city,month,temperature,humidity,date
+Pittsburgh,January,32,65,2026-01-15
+Philadelphia,January,35,68,2026-01-15
+Pittsburgh,January,32,65,2026-01-15
+New York,January,38,70,2026-01-15
+Boston,January,30,72,2026-01-15
+Pittsburgh,February,38,60,2026-02-15
+Philadelphia,February,40,62,2026-02-15
+New York,February,42,65,2026-02-15
+Boston,February,35,68,2026-02-15
+Pittsburgh,February,38,60,2026-02-15
+Pittsburgh,March,48,55,2026-03-15
+Philadelphia,March,52,58,2026-03-15
+New York,March,50,60,2026-03-15
+Boston,March,45,62,2026-03-15
+Pittsburgh,April,58,50,2026-04-15
+Philadelphia,April,62,52,2026-04-15
+Philadelphia,April,62,52,2026-04-15
+New York,April,60,55,2026-04-15
+Boston,April,55,58,2026-04-15
+Pittsburgh,May,68,48,2026-05-15
+Philadelphia,May,72,50,2026-05-15
+New York,May,70,52,2026-05-15
+Boston,May,65,55,2026-05-15
+Pittsburgh,May,68,48,2026-05-15
+Pittsburgh,June,78,45,2026-06-15
+Philadelphia,June,82,48,2026-06-15
+New York,June,80,50,2026-06-15
+Boston,June,75,52,2026-06-15
+Pittsburgh,July,85,42,2026-07-15
+Philadelphia,July,88,45,2026-07-15
+New York,July,86,48,2026-07-15
+New York,July,86,48,2026-07-15
+Boston,July,82,50,2026-07-15
+Pittsburgh,August,83,44,2026-08-15
+Philadelphia,August,86,46,2026-08-15
+New York,August,84,48,2026-08-15
+Boston,August,80,50,2026-08-15
+Pittsburgh,August,83,44,2026-08-15
+Pittsburgh,September,75,50,2026-09-15
+Philadelphia,September,78,52,2026-09-15
+New York,September,76,54,2026-09-15
+Boston,September,72,56,2026-09-15
+Pittsburgh,October,62,55,2026-10-15
+Philadelphia,October,65,58,2026-10-15
+Philadelphia,October,65,58,2026-10-15
+New York,October,64,60,2026-10-15
+Boston,October,58,62,2026-10-15
+Pittsburgh,November,48,62,2026-11-15
+Philadelphia,November,52,65,2026-11-15
+New York,November,50,68,2026-11-15
+Boston,November,45,70,2026-11-15
+Pittsburgh,November,48,62,2026-11-15
+Pittsburgh,December,38,68,2026-12-15
+Philadelphia,December,42,70,2026-12-15
+New York,December,40,72,2026-12-15
+Boston,December,35,75,2026-12-15

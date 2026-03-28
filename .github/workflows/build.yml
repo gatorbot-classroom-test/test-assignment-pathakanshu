@@ -1,0 +1,67 @@
+# Basic workflow
+name: build
+
+# Controls when the action will run
+# Workflow begins with push or PR events
+# Focuses on the main branch only
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+
+# Create one single job
+# This job performs all necessary checks
+jobs:
+  build:
+    # Use the latest version of Ubuntu on Microsoft Azure
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        # Performs all actions on different versions of Python
+        python-version: ["3.11"]
+    # Define the workflow steps
+    steps:
+    # Checkout the code of the repository
+        - name: Check out Repository Code
+          uses: actions/checkout@v4
+          with:
+            fetch-depth: 0
+        # Setup Python for the current language version
+        - name: Setup Python ${{ matrix.python-version }}
+          if: always()
+          uses: actions/setup-python@v5
+          with:
+            python-version: ${{ matrix.python-version }}
+        # Install UV package manager
+        - name: Install UV
+          if: always()
+          run: |
+            curl -LsSf https://astral.sh/uv/install.sh | sh
+            echo "$HOME/.cargo/bin" >> $GITHUB_PATH
+        # Verify UV installation
+        - name: Verify UV Installation
+          if: always()
+          run: |
+            uv --version
+        # Test Tutorial 1 - Weather Analysis
+        - name: Test Tutorial 1 Setup
+          if: always()
+          run: |
+            cd tutorials/tutorial_01_weather_analysis
+            uv venv
+            uv pip install matplotlib pandas plotly seaborn numpy
+        # Test Tutorial 2 - Equation Plotter
+        - name: Test Tutorial 2 Setup
+          if: always()
+          run: |
+            cd tutorials/tutorial_02_equation_plotter
+            uv venv
+            uv pip install matplotlib numpy
+        # Run GatorGrader: see config/gatorgrade.yml
+        - name: Run GatorGrader with GatorGrade
+          if: always()
+          run:  |
+            pipx install gatorgrade
+            pipx inject gatorgrade 'click==8.1.7' --force
+            gatorgrade --config config/gatorgrade.yml
